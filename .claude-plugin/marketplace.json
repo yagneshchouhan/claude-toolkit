@@ -1,0 +1,50 @@
+{
+  "name": "yagnesh-toolkit",
+  "description": "Personal Claude Code toolkit: five community plugins in one marketplace, each fetched from its original source.",
+  "owner": {
+    "name": "Yagnesh Chouhan",
+    "url": "https://github.com/yagneshchouhan"
+  },
+  "plugins": [
+    {
+      "name": "ponytail",
+      "description": "Lazy senior dev mode: forces the simplest solution that works (YAGNI, stdlib first, no unrequested abstractions).",
+      "source": { "source": "github", "repo": "DietrichGebert/ponytail" },
+      "homepage": "https://github.com/DietrichGebert/ponytail",
+      "license": "MIT",
+      "category": "productivity"
+    },
+    {
+      "name": "egm",
+      "description": "Google's Elephant-Goldfish Model: draft design docs with full context, then review them with fresh-eyed subagents before coding.",
+      "source": { "source": "github", "repo": "google/elephant-goldfish-model" },
+      "homepage": "https://egm.dev",
+      "license": "Apache-2.0",
+      "category": "development"
+    },
+    {
+      "name": "agent-reach",
+      "description": "Read-only research toolset: YouTube transcripts, Reddit threads, GitHub issues, X posts, podcasts and web pages.",
+      "source": { "source": "github", "repo": "Panniantong/Agent-Reach" },
+      "homepage": "https://github.com/Panniantong/Agent-Reach",
+      "license": "MIT",
+      "category": "productivity"
+    },
+    {
+      "name": "rea",
+      "description": "Reverse Engineer Anything: analyze shipped apps, packages and native binaries with evidence-backed findings.",
+      "source": { "source": "npm", "package": "rea-agents" },
+      "homepage": "https://rea.tools/",
+      "license": "MIT",
+      "category": "development"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "description": "UI/UX design intelligence: searchable styles, palettes, font pairings, chart types and stack guidelines.",
+      "source": { "source": "github", "repo": "nextlevelbuilder/ui-ux-pro-max-skill" },
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "license": "MIT",
+      "category": "design"
+    }
+  ]
+}
